@@ -19,7 +19,7 @@ spec:
         - name: ghcr-creds
       containers:
         - name: studentportfolio
-          image: ghcr.io/harshdeepsingh8/module_6_part3_main-studentportfolio:2fd1b2d978ccc6f9e0170a9c478fed942555cd7a
+          image: ghcr.io/harshdeepsingh8/module_6_part3_main-studentportfolio:b09498caedd8db4f405aacb8c21a9c065e804f00
           imagePullPolicy: IfNotPresent
           ports:
             - name: http
